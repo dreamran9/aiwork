@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}智能分类算法筛选器 - MCP Server{% endblock %}
+
+{% block content %}
+    {% include 'components/header.html' %}
+    {% include 'components/status_bar.html' %}
+    
+    <div class="grid">
+        {% include 'components/data_card.html' %}
+        {% include 'components/recommend_card.html' %}
+        {% include 'components/train_card.html' %}
+        {% include 'components/compare_card.html' %}
+        {% include 'components/predict_card.html' %}
+        {% include 'components/help_card.html' %}
+    </div>
+{% endblock %}
+
+{% block scripts %}
+    {% include 'components/scripts.html' %}
+{% endblock %}

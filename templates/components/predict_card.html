@@ -1,0 +1,16 @@
+<!-- 预测卡片 -->
+<div class="card">
+    <h2><i>🔮</i> 5. 预测</h2>
+    <div class="form-group">
+        <label for="predictModelSelect">选择已训练模型</label>
+        <select id="predictModelSelect">
+            <option value="">请先训练模型</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="inputData">输入数据 (JSON格式)</label>
+        <textarea id="inputData" rows="4" placeholder='{"sepal length (cm)": 5.1, "sepal width (cm)": 3.5, "petal length (cm)": 1.4, "petal width (cm)": 0.2}'></textarea>
+    </div>
+    <button class="btn" onclick="predict()">🔮 预测</button>
+    <div id="predictResult" class="result-container" style="display: none;"></div>
+</div>

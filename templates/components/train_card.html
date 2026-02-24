@@ -1,0 +1,17 @@
+<!-- 模型训练卡片 -->
+<div class="card">
+    <h2><i>⚙️</i> 3. 模型训练</h2>
+    <div class="form-group">
+        <label for="modelSelect">选择模型</label>
+        <select id="modelSelect">
+            <option value="">请先获取模型列表</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="testSize">测试集比例</label>
+        <input type="number" id="testSize" min="0.1" max="0.4" step="0.05" value="0.2">
+    </div>
+    <button class="btn" onclick="trainModel()">🚀 训练模型</button>
+    <button class="btn secondary" onclick="listModels()">📋 刷新模型列表</button>
+    <div id="trainResult" class="result-container" style="display: none;"></div>
+</div>

@@ -1,0 +1,15 @@
+<!-- 数据上传卡片 -->
+<div class="card">
+    <h2><i>📤</i> 1. 上传数据</h2>
+    <div class="form-group">
+        <label for="fileUpload">选择数据集 (CSV/Excel)</label>
+        <input type="file" id="fileUpload" accept=".csv,.xlsx,.xls">
+    </div>
+    <div class="form-group">
+        <label for="targetColumn">目标列 (可选，默认为最后一列)</label>
+        <input type="text" id="targetColumn" placeholder="例如: target, label, class">
+    </div>
+    <button class="btn" onclick="analyzeData()">🔍 分析数据</button>
+    <button class="btn secondary" onclick="loadSampleData()">📁 加载示例数据</button>
+    <div id="uploadResult" class="result-container" style="display: none;"></div>
+</div>
